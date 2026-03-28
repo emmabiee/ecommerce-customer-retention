@@ -77,14 +77,9 @@ The `.sql` files use **PostgreSQL** syntax for portfolio presentation:
 The Python pipeline (`run_analysis.py`) adapts this logic for local SQLite execution and exports results as Tableau-ready CSVs.
 
 ## Tableau Dashboard
-The 14 exported CSV files are designed for a Tableau Public dashboard covering:
-- Monthly revenue and customer trends
-- Cohort retention heatmap
-- Customer segment breakdown
-- Churn status distribution
-- CLV decile analysis
-- RFM segment comparison
-- Top product performance
+**[View the live dashboard on Tableau Public](https://public.tableau.com/views/E-commerceCustomerRetentionAnalysis/Dashboard1)**
+
+The dashboard covers monthly revenue trends, cohort retention heatmap, RFM segment breakdown, and CLV decile analysis.
 
 ## Setup
 ```bash
